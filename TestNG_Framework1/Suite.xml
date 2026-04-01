@@ -1,0 +1,11 @@
+<suite name = "MrngBatch">
+<test name = "HTMLReport">
+<classes>
+ <class name = "testCases.FirstTestNG">
+</class>
+<class name = "testCases.SecondTestNG">
+</class>
+</classes>
+</test>
+
+</suite>

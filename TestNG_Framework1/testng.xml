@@ -1,0 +1,13 @@
+<suite name="Suite">
+  <test name="HTMLReport1">
+    <classes>
+      <class name="testCases.FirstTestNG"/>
+    </classes>
+  </test>
+
+  <test name="HTMLReport2">
+    <classes>
+      <class name="testCases.SecondTestNG"/>
+    </classes>
+  </test>
+</suite>
